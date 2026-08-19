@@ -40,6 +40,20 @@ pixels are assigned to which leaf region.
 | `plot_spn.py` | Architecture schematic and region-graph maps |
 | `codehash.py` | Hash of executable code, ignoring comments and docstrings |
 
+### Which files you need
+
+The two model families are independent; only `fmnist_data.py` is shared.
+
+| For | Files |
+|---|---|
+| Sum-product network | `fmnist_data.py`, `spn.py`, `train_spn.py`, `verify_spn.py`, `plot_spn.py`, `make_figures.py` |
+| Restricted Boltzmann machine and Boltzmann machine | `fmnist_data.py`, `bm_rbm.py`, `ais.py`, `train_bm_rbm.py`, `verify_bm_rbm.py` |
+| Mixture baselines | `fmnist_data.py`, `baselines.py` |
+
+`regen_figures.py` works with either family and additionally imports `spn.py`
+for the network, or `bm_rbm.py` and `train_bm_rbm.py` for the energy-based
+models.
+
 ## Setup
 
 ```bash
