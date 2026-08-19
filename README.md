@@ -88,6 +88,12 @@ Test log-likelihood in nats, at comparable parameter count.
 | SPN, spatial regions | −137.63 | −120.81 | 706,800 |
 | RBM, 150 epochs | −126.19 | −72.65 | 707,284 |
 
+## Results
+
+The `*_summary.json` files contain the numbers reported in the paper: test
+log-likelihood, completion and reconstruction error, training configuration, and
+the AIS diagnostics for the Restricted Boltzmann Machine.
+
 ## Citation
 
 ```bibtex
