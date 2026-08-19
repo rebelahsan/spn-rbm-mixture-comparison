@@ -77,6 +77,17 @@ function to be well defined. The train/validation split is drawn once from seed
 400 and cached, so every model sees an identical partition. All experiments in the
 paper were run on a single NVIDIA T4 GPU.
 
+## Results
+
+Test log-likelihood in nats, at comparable parameter count.
+
+| Model | Fashion-MNIST | MNIST | Parameters |
+|---|---|---|---|
+| Mixture of Bernoullis, K=800 | −154.80 | −118.80 | 628,000 |
+| SPN, random regions | −176.34 | −161.97 | 706,800 |
+| SPN, spatial regions | −137.63 | −120.81 | 706,800 |
+| RBM, 150 epochs | −126.19 | −72.65 | 707,284 |
+
 ## Citation
 
 ```bibtex
