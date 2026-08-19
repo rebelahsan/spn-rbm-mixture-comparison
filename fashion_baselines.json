@@ -1,0 +1,155 @@
+{
+  "_config": {
+    "dataset": "fashion",
+    "seed": 400,
+    "smoothing_alpha": 0.1,
+    "max_em_iter": 200,
+    "device": "cuda",
+    "torch_version": "2.11.0+cu128",
+    "estimator": "EM for the mixture, closed form for independent Bernoulli; NOT the Adam schedule used for the SPN"
+  },
+  "independent_bernoulli": {
+    "test_ll_nats": {
+      "mean": -383.12656593322754,
+      "std": 65.92596737029783,
+      "sem": 0.6592596737029782,
+      "n": 10000
+    },
+    "val_ll_nats": {
+      "mean": -382.22115284729,
+      "std": 65.8630051706274,
+      "sem": 0.8502877405233764,
+      "n": 6000
+    },
+    "n_parameters": 784,
+    "n_free_parameters": 784,
+    "depth": 1
+  },
+  "mixture_bernoulli_K10": {
+    "test_ll_nats": {
+      "mean": -221.13895443725588,
+      "std": 91.08815993696929,
+      "sem": 0.9108815993696929,
+      "n": 10000
+    },
+    "val_ll_nats": {
+      "mean": -220.64362635676065,
+      "std": 90.48969967047249,
+      "sem": 1.1682169994235025,
+      "n": 6000
+    },
+    "n_parameters": 7850,
+    "n_free_parameters": 7849,
+    "depth": 2,
+    "K": 10,
+    "em_iterations": 40,
+    "fit_seconds": 0.37945079803466797
+  },
+  "mixture_bernoulli_K50": {
+    "test_ll_nats": {
+      "mean": -177.9328325246811,
+      "std": 81.75945090626969,
+      "sem": 0.8175945090626969,
+      "n": 10000
+    },
+    "val_ll_nats": {
+      "mean": -177.57771347459158,
+      "std": 81.5730223648421,
+      "sem": 1.0531031903961288,
+      "n": 6000
+    },
+    "n_parameters": 39250,
+    "n_free_parameters": 39249,
+    "depth": 2,
+    "K": 50,
+    "em_iterations": 200,
+    "fit_seconds": 1.3222689628601074
+  },
+  "mixture_bernoulli_K100": {
+    "test_ll_nats": {
+      "mean": -167.93527049446107,
+      "std": 79.84854692565119,
+      "sem": 0.7984854692565119,
+      "n": 10000
+    },
+    "val_ll_nats": {
+      "mean": -167.3777138818105,
+      "std": 79.72157854592106,
+      "sem": 1.029201153472396,
+      "n": 6000
+    },
+    "n_parameters": 78500,
+    "n_free_parameters": 78499,
+    "depth": 2,
+    "K": 100,
+    "em_iterations": 200,
+    "fit_seconds": 1.9363627433776855
+  },
+  "mixture_bernoulli_K200": {
+    "test_ll_nats": {
+      "mean": -161.61065239715577,
+      "std": 78.5276728336993,
+      "sem": 0.785276728336993,
+      "n": 10000
+    },
+    "val_ll_nats": {
+      "mean": -160.94274036979675,
+      "std": 77.93508111115453,
+      "sem": 1.0061375707627525,
+      "n": 6000
+    },
+    "n_parameters": 157000,
+    "n_free_parameters": 156999,
+    "depth": 2,
+    "K": 200,
+    "em_iterations": 200,
+    "fit_seconds": 3.4093058109283447
+  },
+  "mixture_bernoulli_K500": {
+    "test_ll_nats": {
+      "mean": -156.7728191181183,
+      "std": 78.06226830497334,
+      "sem": 0.7806226830497335,
+      "n": 10000
+    },
+    "val_ll_nats": {
+      "mean": -156.2862325547536,
+      "std": 77.22821853612706,
+      "sem": 0.9970120141589568,
+      "n": 6000
+    },
+    "n_parameters": 392500,
+    "n_free_parameters": 392499,
+    "depth": 2,
+    "K": 500,
+    "em_iterations": 200,
+    "fit_seconds": 7.107929229736328
+  },
+  "mixture_bernoulli_K800": {
+    "test_ll_nats": {
+      "mean": -154.79940474281312,
+      "std": 78.46708098627175,
+      "sem": 0.7846708098627175,
+      "n": 10000
+    },
+    "val_ll_nats": {
+      "mean": -154.45319146410623,
+      "std": 77.81547741788773,
+      "sem": 1.0045934937221952,
+      "n": 6000
+    },
+    "n_parameters": 628000,
+    "n_free_parameters": 627999,
+    "depth": 2,
+    "K": 800,
+    "em_iterations": 193,
+    "fit_seconds": 11.70620059967041
+  },
+  "_selected": {
+    "criterion": "highest validation log-likelihood",
+    "model": "mixture_bernoulli_K800",
+    "K": 800,
+    "val_ll_nats": -154.45319146410623,
+    "test_ll_nats": -154.79940474281312
+  }
+}
